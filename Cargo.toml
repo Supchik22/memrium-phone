@@ -1,0 +1,16 @@
+[package]
+name = "memrium-phone"
+version = "0.1.0"
+edition = "2021"
+description = "Memrium Phone: the paired phone's screen, files and sound on the desktop (Memrium Link)."
+license = "MIT"
+repository = "https://github.com/Supchik22/memrium-phone"
+
+[[bin]]
+name = "memrium_phone"
+path = "src/main.rs"
+
+[dependencies]
+chebrium = { git = "https://github.com/Supchik22/chebrium" }
+# H.264 of a phone's live window, decoded frame by frame with no delay (Cisco's decoder, built from source)
+openh264 = "0.9"
