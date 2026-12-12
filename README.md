@@ -6,4 +6,4 @@ Part of the [Memrium desktop](https://github.com/Supchik22/memrium-desktop), bui
 
 This repository is synced from the desktop's working tree; changes made here directly may be overwritten.
 
-License: MIT.
+License: [GPL 3.0 or later](LICENSE).

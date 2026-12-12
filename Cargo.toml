@@ -3,7 +3,7 @@ name = "memrium-phone"
 version = "0.1.0"
 edition = "2021"
 description = "Memrium Phone: the paired phone's screen, files and sound on the desktop (Memrium Link)."
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/Supchik22/memrium-phone"
 
 [[bin]]
